@@ -1,0 +1,1 @@
+# とってくるものはselectではなくて→get~~ ex)getProductList
