@@ -1,1 +1,1 @@
-# とってくるものはselectではなくて→get~~ ex)getProductList
+- とってくるものはselectではなくて→get~~ ex)getProductList
