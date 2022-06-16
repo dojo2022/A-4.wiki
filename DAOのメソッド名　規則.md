@@ -1,1 +1,2 @@
 - とってくるものはselectではなくて→get~~ ex)getProductList
+- 更新系がupdata
